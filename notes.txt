@@ -1,1 +1,2 @@
-Line 1: Different main branch edit 
+Line 1: Feature branch version 
+feature/conflict-test
